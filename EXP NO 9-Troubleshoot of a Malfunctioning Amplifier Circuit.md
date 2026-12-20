@@ -7,8 +7,9 @@
 <img width="657" height="237" alt="image" src="https://github.com/user-attachments/assets/a0ed600c-09a4-4e95-abce-8df086ebec6b" />
 
 
-## Tabulation
+## Circuit Diagram
+<img width="1600" height="1442" alt="image" src="https://github.com/user-attachments/assets/585e40da-d1dc-4e84-867d-be5c45396ac9" />
 
-## attach semilog graph
 
 ## result
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/a5385ecc-e607-444d-9749-44a82bc3ebc4" />

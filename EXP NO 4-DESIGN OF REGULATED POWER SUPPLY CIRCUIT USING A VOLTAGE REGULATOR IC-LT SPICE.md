@@ -12,4 +12,5 @@
 <img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/c0b8d7ed-ce11-46c0-9c6a-ff001949cdbc" />
 
 ## result
-![Uploading image.png…]()
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/afbd2c31-8589-418a-afdd-a573f7504316" />
+
